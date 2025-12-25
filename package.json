@@ -11,8 +11,17 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "body-parser": "^2.2.1",
     "cors": "^2.8.5",
     "ethers": "^6.16.0",
     "express": "^5.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ati-alm/lion-game-backend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ati-alm/lion-game-backend/issues"
+  },
+  "homepage": "https://github.com/ati-alm/lion-game-backend#readme"
 }
